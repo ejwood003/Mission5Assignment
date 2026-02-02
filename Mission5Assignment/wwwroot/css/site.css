@@ -1,0 +1,224 @@
+/* Cosmere theme: dark blue primary, gold accent */
+:root {
+    --cosmere-dark: #0d1b2a;
+    --cosmere-navy: #1b263b;
+    --cosmere-blue: #415a77;
+    --cosmere-gold: #c9a227;
+    --cosmere-gold-light: #e6c84e;
+    --cosmere-cream: #e8e0d5;
+    --cosmere-muted: #778da9;
+}
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: var(--cosmere-dark);
+    color: var(--cosmere-cream);
+}
+
+/* Navbar */
+.cosmere-nav {
+    background-color: var(--cosmere-navy) !important;
+    border-bottom-color: var(--cosmere-gold) !important;
+}
+
+.text-gold {
+    color: var(--cosmere-gold) !important;
+}
+
+.navbar-brand.text-gold:hover,
+.nav-link.text-gold:hover {
+    color: var(--cosmere-gold-light) !important;
+}
+
+/* Content */
+.cosmere-content {
+    color: var(--cosmere-cream);
+}
+
+.cosmere-heading {
+    color: var(--cosmere-gold);
+    font-weight: 600;
+}
+
+.text-cream {
+    color: var(--cosmere-cream);
+}
+
+.cosmere-text p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* Buttons */
+.btn-cosmere {
+    background-color: var(--cosmere-gold);
+    color: var(--cosmere-dark);
+    border: none;
+    font-weight: 600;
+}
+
+.btn-cosmere:hover {
+    background-color: var(--cosmere-gold-light);
+    color: var(--cosmere-dark);
+}
+
+.btn-cosmere-outline {
+    border: 2px solid var(--cosmere-gold);
+    color: var(--cosmere-gold);
+    background: transparent;
+}
+
+.btn-cosmere-outline:hover {
+    background-color: var(--cosmere-gold);
+    color: var(--cosmere-dark);
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus,
+.form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.2rem var(--cosmere-dark), 0 0 0 0.35rem var(--cosmere-gold);
+}
+
+/* Image placeholders */
+.cosmere-image-placeholder {
+    aspect-ratio: 16 / 10;
+    background: var(--cosmere-navy);
+    border: 2px dashed var(--cosmere-gold);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+}
+
+.cosmere-image-placeholder .placeholder-text {
+    color: var(--cosmere-muted);
+    font-style: italic;
+}
+
+/* Image box that fits around the image (e.g. Cosmere Tierlist) */
+.cosmere-image-wrap {
+    display: inline-block;
+    border: 2px solid var(--cosmere-gold);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--cosmere-navy);
+}
+
+.cosmere-image-wrap img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: bottom;
+}
+
+/* PDF embed (e.g. Cosmere Reading Flowchart) */
+.cosmere-pdf-embed {
+    height: 320px;
+    background: var(--cosmere-navy);
+    border: 2px solid var(--cosmere-gold);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cosmere-pdf-object {
+    width: 100%;
+    height: 320px;
+}
+
+.cosmere-pdf-embed .placeholder-text a {
+    color: var(--cosmere-gold);
+}
+
+/* Calculator */
+.calculator-card {
+    max-width: 400px;
+    padding: 1.5rem;
+    background: var(--cosmere-navy);
+    border: 1px solid var(--cosmere-gold);
+    border-radius: 8px;
+}
+
+.cosmere-input {
+    background-color: var(--cosmere-dark);
+    border: 1px solid var(--cosmere-blue);
+    color: #fff;
+}
+
+.cosmere-input:focus {
+    border-color: var(--cosmere-gold);
+    background-color: var(--cosmere-navy);
+    color: #fff;
+}
+
+.cosmere-input::placeholder {
+    color: var(--cosmere-muted);
+}
+
+/* Keep typed/selected text white in all states */
+.cosmere-input:-webkit-autofill,
+.cosmere-input:-webkit-autofill:hover,
+.cosmere-input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #fff;
+}
+
+.form-label.text-gold {
+    font-weight: 500;
+}
+
+/* Footer */
+.cosmere-footer {
+    background-color: var(--cosmere-navy);
+    border-top-color: var(--cosmere-gold) !important;
+    color: var(--cosmere-muted);
+}
+
+.cosmere-footer a {
+    color: var(--cosmere-gold);
+}
+
+.cosmere-footer a:hover {
+    color: var(--cosmere-gold-light);
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+}
+
+.border-top {
+    border-top: 1px solid var(--cosmere-gold);
+}
+
+.border-bottom {
+    border-bottom: 1px solid var(--cosmere-gold);
+}
+
+.box-shadow {
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
+}
+
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--cosmere-muted);
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}

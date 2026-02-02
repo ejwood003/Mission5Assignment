@@ -1,0 +1,22 @@
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a {
+    color: #c9a227;
+}
+
+.btn-primary {
+    color: #0d1b2a;
+    background-color: #c9a227;
+    border-color: #c9a227;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    color: #0d1b2a;
+    background-color: #c9a227;
+    border-color: #c9a227;
+}

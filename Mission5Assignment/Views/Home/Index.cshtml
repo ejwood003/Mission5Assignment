@@ -1,0 +1,41 @@
+@{
+    ViewData["Title"] = "Brandon Sanderson's Cosmere";
+}
+
+<div class="cosmere-content">
+    <h1 class="cosmere-heading mb-4">Welcome to the Cosmere</h1>
+    <p class="lead text-cream">
+        As a somewhat recent fan to the cosmere, but one who as recently read almost all of Brandon Sanderson's cosmere, I have provided below a subjective reading order and tierlist of the books in the Cosmere.
+    </p>
+
+    <div class="row my-5">
+        <div class="col-md-6 mb-4">
+            <div class="cosmere-pdf-embed">
+                <object data="@Url.Content("~/Cosmere Reading Flowchart.pdf")" type="application/pdf" class="cosmere-pdf-object" title="Cosmere Reading Flowchart">
+                    <p class="placeholder-text">Your browser doesn't support embedded PDFs. <a href="@Url.Content("~/Cosmere Reading Flowchart.pdf")" target="_blank" rel="noopener">Open the Cosmere Reading Flowchart (PDF)</a>.</p>
+                </object>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="cosmere-image-wrap">
+                <img src="@Url.Content("~/Cosmere Tierlist.png")" alt="Cosmere Tierlist"/>
+            </div>
+        </div>
+    </div>
+
+    <div class="cosmere-text">
+        <p>
+            The <strong>Cosmere</strong> is the fictional universe created by author Brandon Sanderson. Many of his fantasy novels and series take place in this shared setting, including <em>Mistborn</em>, <em>The Stormlight Archive</em>, <em>Warbreaker</em>, <em>Elantris</em>, and the novellas in <em>Arcanum Unbounded</em>. While each series can be enjoyed on its own, they are linked by underlying magic systems, worldhopping characters, and an overarching cosmic narrative.
+        </p>
+        <p>
+            What makes the Cosmere special is Sanderson's commitment to hard magic systems—rules that readers can understand and that characters use in clever ways—and his long-term planning. Characters like Hoid (the Wit) appear across multiple worlds, and the deeper you go, the more connections you discover. From Allomancy on Scadrial to Surgebinding on Roshar, each world offers something distinct while contributing to a larger story.
+        </p>
+        <p>
+            Whether you're new to Sanderson's work or a longtime fan, the Cosmere offers endless re-reads and theory-crafting. This page is a place to celebrate that shared passion. Journey before destination.
+        </p>
+    </div>
+
+    <div class="text-center mt-5">
+        <a asp-controller="Home" asp-action="Calculator" class="btn btn-cosmere">Cosmere Tutoring Calculator</a>
+    </div>
+</div>
