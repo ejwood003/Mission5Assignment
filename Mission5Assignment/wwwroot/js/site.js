@@ -1,4 +1,3 @@
-﻿// Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
-// for details on configuring this project to bundle and minify static web assets.
-
-// Write your JavaScript code.
+// Site-wide JavaScript (loaded on every page via _Layout.cshtml).
+// Add any global behavior here (e.g. navbar, shared UI). Page-specific logic
+// (e.g. calculator) lives in its own file and is included via the Scripts section.

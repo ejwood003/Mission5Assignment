@@ -1,15 +1,23 @@
+@*
+    Shared layout for all pages. Provides consistent header, navigation, footer, and scripts.
+    Each view's content is rendered where @RenderBody() appears.
+*@
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>@ViewData["Title"] - The Cosmere</title>
-    <link rel="icon" type="image/png" href="~/cosmere_symbol.png"/>
+    @* Custom Cosmere favicon (cache-busting ?v=1 so browsers pick up the new icon) *@
+    <link rel="icon" type="image/png" href="@Url.Content("~/cosmere_symbol.png")?v=1"/>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
     <link rel="stylesheet" href="~/Mission5Assignment.styles.css" asp-append-version="true"/>
 </head>
 <body>
+@* --------------------------------------------------------------------------- *@
+@* Navigation: same on every page for consistent flow (Hobby | Tutor Calculator) *@
+@* --------------------------------------------------------------------------- *@
 <header>
     <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark cosmere-nav border-bottom box-shadow mb-3">
         <div class="container-fluid">
@@ -31,17 +39,22 @@
         </div>
     </nav>
 </header>
+
+@* Main content area: each view replaces this with its own content *@
 <div class="container">
     <main role="main" class="pb-3">
         @RenderBody()
     </main>
 </div>
 
+@* Footer: copyright and who built the page (consistent across all views) *@
 <footer class="border-top footer cosmere-footer">
     <div class="container text-center">
         &copy; @DateTime.Now.Year - Created by Ethan Wood, a dedicated Cosmere fan
     </div>
 </footer>
+
+@* Scripts: jQuery and Bootstrap on every page; Calculator page adds calculator.js via Scripts section *@
 <script src="~/lib/jquery/dist/jquery.min.js"></script>
 <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 <script src="~/js/site.js" asp-append-version="true"></script>

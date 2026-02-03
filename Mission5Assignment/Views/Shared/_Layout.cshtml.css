@@ -1,3 +1,5 @@
+/* Scoped styles for _Layout.cshtml (optional). Keeps link and button colors
+   aligned with the Cosmere theme when Bootstrap or other styles are used. */
 a.navbar-brand {
     white-space: normal;
     text-align: center;

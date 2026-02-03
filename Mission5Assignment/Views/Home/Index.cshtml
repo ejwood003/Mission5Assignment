@@ -1,15 +1,21 @@
+@*
+    Hobby page: Cosmere fan page with reading flowchart (PDF), tierlist image, intro text, and link to calculator.
+*@
 @{
     ViewData["Title"] = "Brandon Sanderson's Cosmere";
 }
 
 <div class="cosmere-content">
+    @* Page heading and short intro *@
     <h1 class="cosmere-heading mb-4">Welcome to the Cosmere</h1>
     <p class="lead text-cream">
         As a somewhat recent fan to the cosmere, but one who as recently read almost all of Brandon Sanderson's cosmere, I have provided below a subjective reading order and tierlist of the books in the Cosmere.
     </p>
 
+    @* Two media boxes: left = embedded PDF flowchart, right = tierlist image *@
     <div class="row my-5">
         <div class="col-md-6 mb-4">
+            @* Embedded PDF; fallback link for browsers that don't support inline PDF *@
             <div class="cosmere-pdf-embed">
                 <object data="@Url.Content("~/Cosmere Reading Flowchart.pdf")" type="application/pdf" class="cosmere-pdf-object" title="Cosmere Reading Flowchart">
                     <p class="placeholder-text">Your browser doesn't support embedded PDFs. <a href="@Url.Content("~/Cosmere Reading Flowchart.pdf")" target="_blank" rel="noopener">Open the Cosmere Reading Flowchart (PDF)</a>.</p>
@@ -17,12 +23,14 @@
             </div>
         </div>
         <div class="col-md-6 mb-4">
+            @* Tierlist image; box fits around the image via .cosmere-image-wrap *@
             <div class="cosmere-image-wrap">
                 <img src="@Url.Content("~/Cosmere Tierlist.png")" alt="Cosmere Tierlist"/>
             </div>
         </div>
     </div>
 
+    @* Body paragraphs about the Cosmere *@
     <div class="cosmere-text">
         <p>
             The <strong>Cosmere</strong> is the fictional universe created by author Brandon Sanderson. Many of his fantasy novels and series take place in this shared setting, including <em>Mistborn</em>, <em>The Stormlight Archive</em>, <em>Warbreaker</em>, <em>Elantris</em>, and the novellas in <em>Arcanum Unbounded</em>. While each series can be enjoyed on its own, they are linked by underlying magic systems, worldhopping characters, and an overarching cosmic narrative.
@@ -35,6 +43,7 @@
         </p>
     </div>
 
+    @* Navigation to the calculator page *@
     <div class="text-center mt-5">
         <a asp-controller="Home" asp-action="Calculator" class="btn btn-cosmere">Cosmere Tutoring Calculator</a>
     </div>

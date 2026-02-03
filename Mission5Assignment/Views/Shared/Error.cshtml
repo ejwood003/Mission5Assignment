@@ -1,4 +1,8 @@
-﻿@model ErrorViewModel
+@*
+    Error page shown when an unhandled exception occurs (see HomeController.Error).
+    Displays a generic message and the request ID for debugging.
+*@
+@model ErrorViewModel
 @{
     ViewData["Title"] = "Error";
 }
@@ -6,6 +10,7 @@
 <h1 class="text-danger">Error.</h1>
 <h2 class="text-danger">An error occurred while processing your request.</h2>
 
+@* Show request ID when available so support/debugging can trace the request *@
 @if (Model.ShowRequestId)
 {
     <p>

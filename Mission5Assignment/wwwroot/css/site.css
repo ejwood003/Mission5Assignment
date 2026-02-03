@@ -1,4 +1,9 @@
-/* Cosmere theme: dark blue primary, gold accent */
+/* =============================================================================
+   Cosmere theme: dark blue primary, gold accent
+   Used across the hobby and calculator pages for a consistent look.
+   ============================================================================= */
+
+/* Theme color variables (easy to tweak in one place) */
 :root {
     --cosmere-dark: #0d1b2a;
     --cosmere-navy: #1b263b;
@@ -9,6 +14,7 @@
     --cosmere-muted: #778da9;
 }
 
+/* Base layout: full-height document, sticky footer needs margin on body */
 html {
     font-size: 14px;
     position: relative;
@@ -27,7 +33,9 @@ body {
     color: var(--cosmere-cream);
 }
 
-/* Navbar */
+/* -----------------------------------------------------------------------------
+   Navbar: dark navy with gold links
+   ----------------------------------------------------------------------------- */
 .cosmere-nav {
     background-color: var(--cosmere-navy) !important;
     border-bottom-color: var(--cosmere-gold) !important;
@@ -42,7 +50,9 @@ body {
     color: var(--cosmere-gold-light) !important;
 }
 
-/* Content */
+/* -----------------------------------------------------------------------------
+   Main content: headings and body text
+   ----------------------------------------------------------------------------- */
 .cosmere-content {
     color: var(--cosmere-cream);
 }
@@ -61,7 +71,9 @@ body {
     line-height: 1.6;
 }
 
-/* Buttons */
+/* -----------------------------------------------------------------------------
+   Buttons: gold primary, gold outline secondary
+   ----------------------------------------------------------------------------- */
 .btn-cosmere {
     background-color: var(--cosmere-gold);
     color: var(--cosmere-dark);
@@ -85,12 +97,15 @@ body {
     color: var(--cosmere-dark);
 }
 
+/* Focus ring for accessibility (gold outline) */
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus,
 .form-control:focus, .form-check-input:focus {
     box-shadow: 0 0 0 0.2rem var(--cosmere-dark), 0 0 0 0.35rem var(--cosmere-gold);
 }
 
-/* Image placeholders */
+/* -----------------------------------------------------------------------------
+   Image placeholders (empty boxes with dashed border; used if no image yet)
+   ----------------------------------------------------------------------------- */
 .cosmere-image-placeholder {
     aspect-ratio: 16 / 10;
     background: var(--cosmere-navy);
@@ -123,7 +138,9 @@ body {
     vertical-align: bottom;
 }
 
-/* PDF embed (e.g. Cosmere Reading Flowchart) */
+/* -----------------------------------------------------------------------------
+   PDF embed (e.g. Cosmere Reading Flowchart) – fixed height so viewer has room
+   ----------------------------------------------------------------------------- */
 .cosmere-pdf-embed {
     height: 320px;
     background: var(--cosmere-navy);
@@ -141,7 +158,9 @@ body {
     color: var(--cosmere-gold);
 }
 
-/* Calculator */
+/* -----------------------------------------------------------------------------
+   Calculator page: card and inputs
+   ----------------------------------------------------------------------------- */
 .calculator-card {
     max-width: 400px;
     padding: 1.5rem;
@@ -166,7 +185,7 @@ body {
     color: var(--cosmere-muted);
 }
 
-/* Keep typed/selected text white in all states */
+/* Keep typed/selected text white in all states (including browser autofill) */
 .cosmere-input:-webkit-autofill,
 .cosmere-input:-webkit-autofill:hover,
 .cosmere-input:-webkit-autofill:focus {
@@ -177,7 +196,9 @@ body {
     font-weight: 500;
 }
 
-/* Footer */
+/* -----------------------------------------------------------------------------
+   Footer: sticky at bottom, same theme colors
+   ----------------------------------------------------------------------------- */
 .cosmere-footer {
     background-color: var(--cosmere-navy);
     border-top-color: var(--cosmere-gold) !important;
@@ -200,6 +221,7 @@ body {
     line-height: 60px;
 }
 
+/* Shared border and shadow utilities */
 .border-top {
     border-top: 1px solid var(--cosmere-gold);
 }
@@ -212,6 +234,7 @@ body {
     box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
 }
 
+/* Bootstrap form floating labels (placeholder color) */
 .form-floating > .form-control-plaintext::placeholder,
 .form-floating > .form-control::placeholder {
     color: var(--cosmere-muted);
