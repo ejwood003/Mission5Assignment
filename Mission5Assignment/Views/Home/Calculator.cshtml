@@ -1,0 +1,43 @@
+@*
+    Tutor calculator page: user enters hours; hourly rate is fixed and read-only.
+    Total is computed with jQuery in calculator.js (validation + calculation on button click).
+*@
+@{
+    ViewData["Title"] = "Tutor Calculator";
+}
+
+<div class="cosmere-content calculator-page">
+    <h1 class="cosmere-heading mb-4">Cosmere Tutoring Calculator</h1>
+    <p class="text-cream mb-4">
+        Find out how much it would cost to get personalized tutoring about the Cosmere. Enter the number of hours you need below.
+    </p>
+
+    @* Calculator form: hours (input), rate (read-only), button, total (read-only output) *@
+    <div class="calculator-card">
+        <div class="mb-3">
+            <label for="hours" class="form-label text-gold">Number of hours needed</label>
+            <input type="text" id="hours" class="form-control cosmere-input" placeholder="e.g. 5"/>
+            @* Validation messages shown by calculator.js when input is empty, invalid, or not positive *@
+            <div id="hoursError" class="text-danger mt-1 small" style="display: none;"></div>
+        </div>
+        <div class="mb-3">
+            <label for="hourlyRate" class="form-label text-gold">Hourly rate (per hour)</label>
+            <input type="text" id="hourlyRate" class="form-control cosmere-input" value="25" readonly/>
+        </div>
+        <button type="button" id="calculateBtn" class="btn btn-cosmere mb-3">Calculate Total</button>
+        <div class="mb-3">
+            <label for="total" class="form-label text-gold">Total cost</label>
+            <input type="text" id="total" class="form-control cosmere-input" readonly placeholder="0.00"/>
+        </div>
+    </div>
+
+    @* Navigation back to the hobby page *@
+    <div class="text-center mt-4">
+        <a asp-controller="Home" asp-action="Index" class="btn btn-cosmere-outline">Back to Cosmere Home</a>
+    </div>
+</div>
+
+@* Load calculator logic (jQuery validation and total calculation) only on this page *@
+@section Scripts {
+    <script src="~/js/calculator.js" asp-append-version="true"></script>
+}
